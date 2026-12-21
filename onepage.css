@@ -41,12 +41,15 @@ button { font:inherit; }
 .section-intro { margin-bottom:2rem; }
 .section-intro h2,.contact-section h2,.publications-page > .pub-intro h2 { color:#193650; font-family:var(--serif); font-size:2rem; font-weight:500; letter-spacing:-.035em; line-height:1.25; margin:0 0 .7rem; }
 .section-intro > p { color:#596a7b; max-width:810px; font-size:1rem; }
-.research-project { display:grid; grid-template-columns:245px minmax(0,1fr); gap:2.7rem; padding:.6rem 0 2.2rem; }
+.research-project { display:grid; grid-template-columns:280px minmax(0,1fr); gap:2.5rem; align-items:start; padding:.6rem 0 2.2rem; }
 .research-project + .research-project { padding-top:2.2rem; border-top:1px solid #e7ecf1; }
 .research-project:last-child { padding-bottom:.2rem; }
-.research-image img { display:block; width:100%; height:auto; object-fit:contain; object-position:top; border:1px solid #e1e7ed; border-radius:5px; background:#fff; }
+.research-image img { display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; object-position:center; border:1px solid #e1e7ed; border-radius:7px; background:#fff; }
 .research-image > a { display:block; }
-.research-image figcaption { margin-top:.6rem; color:#586b7e; font-size:.875rem; line-height:1.55; }
+.research-image figcaption { margin-top:.7rem; color:#586b7e; font-size:.875rem; line-height:1.55; }
+.research-news-title { display:block; font-weight:600; line-height:1.45; text-decoration:none; }
+.research-news-title:hover { text-decoration:underline; }
+.research-news-source { display:block; margin-top:.35rem; color:#667789; }
 .research-copy .eyebrow { margin-bottom:.5rem; }
 .research-copy h3 { font-size:1.32rem; line-height:1.45; letter-spacing:-.02em; margin-bottom:.8rem; color:#193650; font-weight:650; }
 .research-copy p:not(.eyebrow) { font-size:.97rem; line-height:1.8; margin-bottom:.7rem; }
@@ -151,9 +154,8 @@ button { font:inherit; }
   .job-market { order:2; }
   .section-intro h2,.contact-section h2,.publications-page > .pub-intro h2 { font-size:1.85rem; }
   .research-project { grid-template-columns:1fr; gap:1.1rem; padding-bottom:1.7rem; }
-  .research-image { max-width:260px; }
-  .research-image img { object-fit:contain; object-position:left top; border:0; }
-  .research-image figcaption { font-size:.875rem; margin-top:.35rem; }
+  .research-image { width:100%; max-width:100%; }
+  .research-image figcaption { font-size:.875rem; margin-top:.65rem; }
   .research-copy h3 { font-size:1.25rem; }
   .news-entry { grid-template-columns:1fr; gap:.2rem; padding:1rem 0; }
   .news-date { font-size:.84rem; }
